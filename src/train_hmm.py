@@ -15,7 +15,7 @@ from .dataset import SplitData, load_split
 logging.getLogger("hmmlearn").setLevel(logging.ERROR)  # silencia avisos de convergencia
 logger = logging.getLogger(__name__)
 
-MODEL_PATH = config.MODELS_DIR / "hmm_6_1.pkl"
+MODEL_PATH = config.MODELS_DIR / "hmm_4_3.pkl"
 
 
 def left_to_right(n_states: int, self_prob: float = 0.6) -> tuple[np.ndarray, np.ndarray]:

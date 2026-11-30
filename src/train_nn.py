@@ -16,7 +16,7 @@ from .dataset import load_split
 
 logger = logging.getLogger(__name__)
 
-MODEL_PATH = config.MODELS_DIR / "mlp.pt"
+MODEL_PATH = config.MODELS_DIR / "mlp_256_dropout.pt"
 LABEL_TO_IDX = {l: i for i, l in enumerate(config.LABELS)}
 
 
